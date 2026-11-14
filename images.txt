@@ -5,8 +5,8 @@
 
 
 # node:24.22.3-bookworm-slim
-# golang:1.26.5-bookworm
-debian:bookworm-slim
+golang:1.26.5-bookworm
+# debian:bookworm-slim
 
 # docker:28.5.2-cli
 # golang:1.26.5-alpine
